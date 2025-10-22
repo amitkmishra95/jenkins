@@ -4,5 +4,6 @@ class m{
   {
     System.out.println("hello");
     System.out.println("Connected with Jenkins");
+    System.out.println("Testing jenkin cicd");
   }
 }
